@@ -15,7 +15,6 @@
 
 from __future__ import annotations
 
-import os
 from typing import TypeVar
 
 import httpx
@@ -26,7 +25,6 @@ from kiota_http.httpx_request_adapter import HttpxRequestAdapter
 
 from .clients.rest.feedback_client import FeedbackClient
 from .clients.rest.message_client import MessageClient
-from .clients.rest.negotiation_client import NegotiationClient
 from .clients.rest.notification_client import NotificationClient
 from .configuration.communication_configuration import (
     CommunicationConfiguration,
@@ -34,10 +32,9 @@ from .configuration.communication_configuration import (
 from .configuration.kiota_auth_provider import KiotaAuthProvider
 from .generated_kiota.feedback.feedback_api_client import FeedbackApiClient
 from .generated_kiota.message.message_api_client import MessageApiClient
-from .generated_kiota.negotiation.negotiation_api_client import NegotiationApiClient
 from .generated_kiota.notification.notification_api_client import NotificationApiClient
 
-T = TypeVar("T", FeedbackApiClient, MessageApiClient, NegotiationApiClient, NotificationApiClient)
+T = TypeVar("T", FeedbackApiClient, MessageApiClient, NotificationApiClient)
 
 
 class CommunicationClient:
@@ -46,11 +43,10 @@ class CommunicationClient:
             config = CommunicationConfiguration()
         self.configuration = config
 
-        verify_tls = os.getenv("EBAY_QA_TLS_VERIFY", "true").lower() != "false"
         self._rest_http_client: httpx.AsyncClient = httpx.AsyncClient(
             timeout=httpx.Timeout(10.0, connect=10.0, read=30.0, write=30.0),
             limits=httpx.Limits(max_connections=100, max_keepalive_connections=20),
-            verify=verify_tls,
+            verify=True,
         )
 
         auth = BaseBearerTokenAuthenticationProvider(KiotaAuthProvider(config))
@@ -59,9 +55,6 @@ class CommunicationClient:
         )
         self.message = MessageClient(
             self._create_kiota_client(MessageApiClient, auth, config.get_message_base_url()), config
-        )
-        self.negotiation = NegotiationClient(
-            self._create_kiota_client(NegotiationApiClient, auth, config.get_negotiation_base_url()), config
         )
         self.notification = NotificationClient(
             self._create_kiota_client(NotificationApiClient, auth, config.get_notification_base_url()), config

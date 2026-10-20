@@ -3,12 +3,7 @@
 from __future__ import annotations
 
 from .client import CommunicationClient
-from .clients.rest import (
-    FeedbackClient,
-    MessageClient,
-    NegotiationClient,
-    NotificationClient,
-)
+from .clients.rest import FeedbackClient, MessageClient, NotificationClient
 from .configuration import (
     CommunicationConfiguration,
     KiotaAuthProvider,
@@ -25,7 +20,6 @@ __all__ = [
     "KiotaAuthProvider",
     "FeedbackClient",
     "MessageClient",
-    "NegotiationClient",
     "NotificationClient",
     "CommunicationException",
 ]
