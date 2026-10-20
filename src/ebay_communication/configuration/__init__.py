@@ -2,14 +2,18 @@
 
 from __future__ import annotations
 
-from .communication_configuration import CommunicationConfiguration
+from .communication_configuration import (
+    DEFAULT_ALLOWED_HOSTS,
+    CommunicationConfiguration,
+)
 from .kiota_auth_provider import KiotaAuthProvider
 from .request_options import RequestOptions
 from .token_context import TokenContext
 
 __all__ = [
-    "CommunicationConfiguration",
+    "DEFAULT_ALLOWED_HOSTS",
     "KiotaAuthProvider",
+    "CommunicationConfiguration",
     "RequestOptions",
     "TokenContext",
 ]

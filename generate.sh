@@ -36,11 +36,6 @@ kiota generate -l python -d specs/openapi/message.json \
   -c MessageApiClient -n ebay_communication.generated_kiota.message \
   -o src/ebay_communication/generated_kiota/message --ebc --co
 
-echo "Generating NegotiationApiClient..."
-kiota generate -l python -d specs/openapi/negotiation.json \
-  -c NegotiationApiClient -n ebay_communication.generated_kiota.negotiation \
-  -o src/ebay_communication/generated_kiota/negotiation --ebc --co
-
 echo "Generating NotificationApiClient..."
 kiota generate -l python -d specs/openapi/notification.json \
   -c NotificationApiClient -n ebay_communication.generated_kiota.notification \
