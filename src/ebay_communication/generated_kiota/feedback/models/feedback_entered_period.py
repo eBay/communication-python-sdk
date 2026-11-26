@@ -26,9 +26,9 @@ class FeedbackEnteredPeriod(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The unit for the feedback entry period's <strong>value</strong>. Supported value: <code>DAY</code>.
+    # The unit for the feedback entry period's <strong>value</strong>. Supported values: <code>DAY</code> or <code>YEAR</code>.
     unit: Optional[str] = None
-    # The value for the feedback entry period, specified in units of <strong>unit</strong>. Supported values are <code>7</code>, <code>30</code>, <code>90</code>, <code>180</code>, or <code>365</code>.
+    # The value for the feedback entry period, specified in units of <strong>unit</strong>. Supported values are <code>30</code>, <code>90</code>, <code>180</code>, or <code>365</code> when the <strong>unit</strong> is <code>DAY</code>, or <code>5</code> when the <strong>unit</strong> is <code>YEAR</code> (for older feedback).
     value: Optional[int] = None
     
     @staticmethod

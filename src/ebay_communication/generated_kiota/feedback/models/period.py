@@ -28,7 +28,7 @@ class Period(AdditionalDataHolder, Parsable):
 
     # The unit of the period's <strong>value</strong>. Supported value: <code>DAY</code>.
     unit: Optional[str] = None
-    # The value for the feedback period, specified in units of <strong>unit</strong>. Supported value: <code>90</code>.
+    # The value for the feedback period, specified in units of <strong>unit</strong>. Supported values are <code>7</code>, <code>30</code>, <code>180</code>, or <code>365</code>. If the <strong>period</strong> filter is set (<code>30</code>, <code>180</code>, or <code>365</code>), the returned value matches the filter. If the filter is omitted, entries for all periods (<code>7</code>, <code>30</code>, <code>180</code>, and <code>365</code>) are returned. If <strong>excludeRepeatFeedback</strong> is <code>true</code>, only <code>365</code> is returned.
     value: Optional[int] = None
     
     @staticmethod

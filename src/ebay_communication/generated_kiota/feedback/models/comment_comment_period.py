@@ -28,7 +28,7 @@ class CommentCommentPeriod(AdditionalDataHolder, Parsable):
 
     # Unit of time for the <strong>value</strong>. Supported values: <code>DAY</code> or <code>YEAR</code>.
     unit: Optional[str] = None
-    # Value of the time period expressed in the period contained in the <strong>unit</strong>. Supported values are <code>30</code>, <code>60</code>, or <code>365</code>. <p>See the <strong>commentPeriod</strong> container for more information.</p>
+    # Value of the time period expressed in the period contained in the <strong>unit</strong>. Supported values are <code>30</code>, <code>90</code>, <code>180</code>, or <code>365</code> when the <strong>unit</strong> is <code>DAY</code>, or <code>5</code> when the <strong>unit</strong> is <code>YEAR</code> (for older feedback). <p>See the <strong>commentPeriod</strong> container for more information.</p>
     value: Optional[int] = None
     
     @staticmethod
