@@ -28,7 +28,7 @@ class MessageMedia(AdditionalDataHolder, Parsable):
 
     # The name of the media attached to the message.
     media_name: Optional[str] = None
-    # The type of media attached to the message.<br><br><strong>Valid values:</strong><ul><li><code>IMAGE</code></li><li><code>PDF</code></li><li><code>DOC</code></li><li><code>TXT</code></li></ul>
+    # The type of media attached to the message.<br><br><strong>Valid value:</strong><ul><li><code>IMAGE</code></li></ul>Supported image formats include <code>.png</code>, <code>.jpg</code>, etc.
     media_type: Optional[str] = None
     # The URL of the self-hosted media attached to the message. URLs must use the "HTTPS" protocol.
     media_url: Optional[str] = None
