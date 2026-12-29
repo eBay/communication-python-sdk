@@ -9,10 +9,10 @@ Python client for eBay feedback, buyer-seller messages, and notifications.
 
 ## Installation
 
-From a checkout of this repository:
+Install from [PyPI](https://pypi.org/project/ebay-communication-python-sdk/):
 
 ```bash
-python -m pip install .
+pip install ebay-communication-python-sdk
 ```
 
 ## Usage
