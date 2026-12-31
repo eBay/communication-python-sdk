@@ -26,7 +26,7 @@ class FeedbackRatingValueDistribution(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> represents three positive ratings were returned.
+    # An integer representing the number of occurrences for a specific feedback rating <strong>value</strong>. For example, for the <code>POSITIVE</code> <strong>value</strong>, a <code>3</code> returned as the <strong>count</strong> indicates that three positive ratings were returned.
     count: Optional[int] = None
     # A string indicating the specific feedback rating value. Supported values include <code>POSITIVE</code>, <code>NEUTRAL</code>, <code>NEGATIVE</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, and <code>5</code>.
     value: Optional[str] = None

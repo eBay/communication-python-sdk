@@ -30,7 +30,7 @@ class Topic(AdditionalDataHolder, Parsable):
     coarse_topic: Optional[str] = None
     # <p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Fine topics are not currently  supported.</span></p>A more specific detail or subtopic related to the coarse topic. 
     fine_topic: Optional[str] = None
-    # This array lists any text snippets, phrases, or examples from the feedback that supports the detected topic.
+    # This array lists any text snippets, phrases, or examples from the feedback that support the detected topic.
     highlighted_texts: Optional[list[str]] = None
     # This field indicates a classification of the feedback, whether the feedback is <code>Positive</code>, <code>Negative</code>, or <code>Neutral</code>.
     sentiment: Optional[str] = None

@@ -33,7 +33,7 @@ class AwaitingFeedbackResponse(AdditionalDataHolder, Parsable):
 
     # This container returns the number of line items awaiting feedback. The <strong>asSeller</strong> and <strong>asBuyer</strong> fields return the total count of items awaiting feedback as seller and buyer and are not affected by the <strong>userRole</strong> filter.
     items_awaiting_feedback_count: Optional[ItemsAwaitingFeedbackCount] = None
-    # This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or that match the filter criteria.
+    # This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or none match the filter criteria.
     line_items: Optional[list[AwaitingFeedback]] = None
     # This container provides pagination information for the returned line items awaiting feedback (as filtered).
     pagination: Optional[Pagination] = None

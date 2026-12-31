@@ -47,7 +47,7 @@ class ConversationRequestBuilder(BaseRequestBuilder):
     def by_conversation_id(self,conversation_id: str) -> WithConversation_ItemRequestBuilder:
         """
         Gets an item from the ebay_communication.generated_kiota.message.conversation.item collection
-        param conversation_id: This path parameters specify the unique identifier of the conversation that is to be retrieved.<br><br>Use the <a href="/develop/api/sell/message_api#sell-message_api-conversation-getconversations">getConversations</a> method to retrieve conversation ID values.
+        param conversation_id: This path parameter specifies the unique identifier of the conversation that is to be retrieved.<br><br>Use the <a href="/develop/api/sell/message_api#sell-message_api-conversation-getconversations">getConversations</a> method to retrieve conversation ID values.
         Returns: WithConversation_ItemRequestBuilder
         """
         if conversation_id is None:

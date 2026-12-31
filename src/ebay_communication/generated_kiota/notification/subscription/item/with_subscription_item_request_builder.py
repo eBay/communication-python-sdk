@@ -93,7 +93,7 @@ class WithSubscription_ItemRequestBuilder(BaseRequestBuilder):
     
     async def put(self,body: UpdateSubscriptionRequest, request_configuration: Optional[RequestConfiguration[QueryParameters]] = None) -> None:
         """
-        This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a>methods.
+        This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a> methods.
         param body: The create subscription request.
         param request_configuration: Configuration for the request such as headers, query parameters, and middleware options.
         Returns: None
@@ -139,7 +139,7 @@ class WithSubscription_ItemRequestBuilder(BaseRequestBuilder):
     
     def to_put_request_information(self,body: UpdateSubscriptionRequest, request_configuration: Optional[RequestConfiguration[QueryParameters]] = None) -> RequestInformation:
         """
-        This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a>methods.
+        This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.<br><br><span class="tablenote"><b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.</span><br><br>You can pause and restart a subscription. See the <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</a> and <a href="/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</a> methods.
         param body: The create subscription request.
         param request_configuration: Configuration for the request such as headers, query parameters, and middleware options.
         Returns: RequestInformation
