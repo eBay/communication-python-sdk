@@ -29,7 +29,7 @@ class MessageDetail(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # The date,  in ISO 8601 format, the message was received.
+    # The date, in ISO 8601 format, on which the message was received.
     created_date: Optional[str] = None
     # The message text.
     message_body: Optional[str] = None

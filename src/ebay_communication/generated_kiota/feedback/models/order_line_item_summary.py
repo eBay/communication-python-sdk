@@ -41,7 +41,7 @@ class OrderLineItemSummary(AdditionalDataHolder, Parsable):
     order_line_item_attributes: Optional[list[OrderLineItemAttribute]] = None
     # The unique identifier of the line item for this feedback. It is conditionally returned based on the authorization flow and user context. See <strong>orderLineItemSummary</strong> for details on when this field is included.
     order_line_item_id: Optional[str] = None
-    # This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days
+    # This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days.
     transaction_period: Optional[TransactionPeriod] = None
     
     @staticmethod

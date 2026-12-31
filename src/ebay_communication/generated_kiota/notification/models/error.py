@@ -36,15 +36,15 @@ class Error(APIError, AdditionalDataHolder, Parsable):
     domain: Optional[str] = None
     # A unique number to identify the error.
     error_id: Optional[int] = None
-    # An array of request elements most closely associated to the error.
+    # An array of request elements most closely associated with the error.
     input_ref_ids: Optional[list[str]] = None
     # A more detailed explanation of the error.
     long_message: Optional[str] = None
     # Information on how to correct the problem, in the end user's terms and language where applicable.
     message: Optional[str] = None
-    # An array of request elements most closely associated to the error.
+    # An array of request elements most closely associated with the error.
     output_ref_ids: Optional[list[str]] = None
-    # An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+    # An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
     parameters: Optional[list[ErrorParameter]] = None
     # Further helps indicate which subsystem the error is coming from. System subcategories include: Initialization, Serialization, Security, Monitoring, Rate Limiting, etc.
     subdomain: Optional[str] = None

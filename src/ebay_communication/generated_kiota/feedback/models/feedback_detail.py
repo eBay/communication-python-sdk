@@ -37,7 +37,7 @@ class FeedbackDetail(AdditionalDataHolder, Parsable):
     # Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.
     additional_data: dict[str, Any] = field(default_factory=dict)
 
-    # If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
+    # If the returned value is <code>true</code>, feedback was generated and added automatically by eBay. If a seller has a feedback score of 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.</span></p>
     automated_feedback: Optional[bool] = None
     # This enumerated value indicates the type of feedback: <code>POSITIVE</code>, <code>NEUTRAL</code>, <code>NEGATIVE</code>. <br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>Sellers can only leave positive feedback for buyers.</span></p>
     comment_type: Optional[FeedbackRatingValuesEnum] = None
@@ -51,7 +51,7 @@ class FeedbackDetail(AdditionalDataHolder, Parsable):
     feedback_entered_period: Optional[FeedbackEnteredPeriod] = None
     # The unique identifier of the feedback entry.
     feedback_id: Optional[str] = None
-    # This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
+    # This array contains a list of ratings attached to feedback.<br><p><span class="tablenote"><span style="color:#004680"><strong>Note: </strong>This array only applies to buyers' feedback for sellers (sellers can only give positive feedback to buyers).</span></p>
     feedback_ratings: Optional[list[FeedbackRating]] = None
     # The feedback receiver's feedback score after receiving this specific feedback.
     feedback_score: Optional[int] = None
